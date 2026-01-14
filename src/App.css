@@ -28,6 +28,81 @@
   color: #61dafb;
 }
 
+
+
+/*Name Input Field Styles*/
+.nameInput{
+  padding: 12px 20px;
+  margin: 8px 0;
+  box-sizing: border-box;
+  border: 2px solid #ccc;
+  border-radius: 4px;
+  background-color: #f8f8f8;
+  font-size: 16px;
+  transition: 0.5s;
+}
+.nameInput:focus{
+  border: 2px solid #555;
+  background-color: #e0f7fa;
+  outline: none;
+}
+.nameInput canvas{
+  border-radius: 4px;
+}
+.nameInput animation{
+  animation-fill-mode: both;
+  animation: bounce 2s;
+}
+
+/* Button styles*/
+.btn_class{
+  background-color: #35b4b4; /* Cyan */
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 20px;
+  transition-duration: 0.4s;
+
+}
+
+.btn_class:hover{
+  background-color: #647daf;
+  color: white;
+  animation-fill-mode: both;
+  animation: bounce 2s;
+}
+
+.btn_class:active{
+  background-color: #2e8b8b;
+  box-shadow: 0 5px #666;
+  transform: translateY(4px);
+}
+
+.btn_class:focus{
+  outline: none;
+  cursor: crosshair;
+}
+
+
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-30px);
+  }
+  60% {
+    transform: translateY(-15px);
+  }
+}
+
+/* Spin animation for logo */
 @keyframes App-logo-spin {
   from {
     transform: rotate(0deg);
@@ -36,3 +111,4 @@
     transform: rotate(360deg);
   }
 }
+
